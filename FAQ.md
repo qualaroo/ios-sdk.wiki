@@ -1,1 +1,1 @@
-There were no questions asked yet.
+There are no questions asked yet.
