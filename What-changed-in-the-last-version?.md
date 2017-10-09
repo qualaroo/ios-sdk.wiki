@@ -1,5 +1,16 @@
 Change Log:
-<details>
+<details open>
+  <summary>1.2.2</summary><p>
+
+  * Fixed margins for single answer selection list (radio) and multiple answer selection list (checkbox).
+  * Fixed size for question header.
+</p></details>
+<details open>
+  <summary>1.2.1</summary><p>
+
+  * Bitcode disabled. 
+</p></details>
+<details open>
   <summary>1.2.0</summary><p>
 
   * Addjusted to support iOS 11. 
@@ -8,7 +19,7 @@ Change Log:
   * Possibility to target by known/unknown user.
   * Possibility to target only chosen percent of users.
 </p></details>
-<details>
+<details open>
   <summary>1.1.0</summary><p>
 
   * Option to hide "Next" button for questions with single answer (radio questions).
@@ -19,14 +30,14 @@ Change Log:
   * Possibility to add/remove/update custom properties.
   * Added Drag&Scroll pattern for questions with long answer list.
 </p></details>
-<details>
+<details open>
   <summary>1.0.0</summary><p>
 
   * Recording impressions.
   * Slideing added to NPS questions.
   * Minor graphic adjustments.
 </p></details>
-<details>
+<details open>
   <summary>0.8.0</summary><p>
 
   * First release of native Qualaroo SDK :)
