@@ -2,8 +2,8 @@
 #### Supported iOS versions: 
 iOS 8 to iOS 11
 #### Used Swift version: 
-Swift 4 (since 1.3.0)  
-Swift 3.1 (up to 1.2.2)
+* Swift 4 (since 1.3.0)  
+* Swift 3.1 (up to 1.2.2)
 #### Other settings:
 Bitcode is disabled.
 The framework includes `x86_64` and `i386` architectures.  
