@@ -22,7 +22,7 @@ More about why do we need to do this is described [here](http://ikennd.ac/blog/2
 
 #### Customization options
 We support setting colors for background, text, buttons (enabled, disabled colors and color of text on the button). Apart from that, there is a possibility to set border color which is used for: the color of the accessories on lists (radio and checkbox images), NPS control, text field border, close button.
-If custom logo won't be set we will use application logo instead.
+If custom logo won't be set we will use your iOS app icon instead.
 
 #### Supported options for targeting survey
 **Frequency** - You can decide how often a user would be able to see this survey. Three options are possible. Regardless which one will be chosen minimum amount of time before showing the same survey again is 72 hours.
