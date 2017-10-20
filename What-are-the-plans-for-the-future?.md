@@ -9,6 +9,6 @@
 **Percentage** - You can decide how many percents of users will be able to see this survey. Once decided that user is not in this group we won't check this survey for him again unless you raise in targeting options percent of visitors that are targeted.
 
 ### Upcoming activation options:
-**Manually**
-**By date**
-**By number of responses**
+**Manually**  
+**By date**  
+**By number of responses**  
