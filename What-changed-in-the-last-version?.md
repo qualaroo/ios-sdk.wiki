@@ -24,7 +24,7 @@ Change Log:
 
   * Added support for iOS 11. 
   * Added support for iOS 8.
-  * Posibility to target by device type (iPad, iPhone).
+  * Possibility to target by device type (iPad, iPhone).
   * Possibility to target by known/unknown user.
   * Possibility to target only chosen percent of users.
 </p></details>
