@@ -5,7 +5,7 @@ iOS 8 to iOS 11
 * Swift 4 (since 1.3.0)  
 * Swift 3.1 (up to 1.2.2)
 #### Other settings:
-Bitcode is disabled.
+Bitcode is disabled.  
 The framework includes `x86_64` and `i386` architectures.  
 You can use a simulator, but you need to add custom stripping script to `Build Phases` in order to upload the archive to AppStore.  
 More about why do we need to do this is described [here](http://ikennd.ac/blog/2015/02/stripping-unwanted-architectures-from-dynamic-libraries-in-xcode/) and [here](https://dahuayuan.wordpress.com/2017/10/18/how-to-upload-an-app-with-universal-framework/).
