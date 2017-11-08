@@ -1,4 +1,19 @@
 Change Log:
+
+<details open>
+  <summary>1.4.0</summary><p>
+
+* Added support for Lead Generation Form
+* Added few targeting options: 
+  * By known/unknown users.
+  * By device type.
+  * Only selected percentage of users.
+* Added possibility to display call-to-action button on messages.
+* **[Breaking change]** Try-catch mechanism replaced with logging results of actions.
+* Possibility to add/remove a single user property to an existing dictionary and to get current user properties (the dictionary is in memory only).
+* Added static functions that can be used to check if the configuration with apiKey was done: `isConfigured()` and to check if survey list was already downloaded: `isReady()`.
+* Logo image can be set and then downloaded from the dashboard.
+</p></details>
 <details open>
   <summary>1.3.0</summary><p>
 
