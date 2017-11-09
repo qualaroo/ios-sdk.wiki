@@ -1,3 +1,7 @@
+---
+#### Keep in mind that this page describes features for iOS version.
+#### Android version can have minor differences that [can be checked here](https://github.com/qualaroo/AndroidSDK/wiki).  
+---
 ### Supported question types:
 - Text
 - Dropdown
