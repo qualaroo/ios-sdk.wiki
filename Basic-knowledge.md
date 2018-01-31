@@ -1,0 +1,59 @@
+There are two types of views that we can show:
+- [Questions](#Questions)
+- [Messages](#Messages) 
+
+<a name="Questions"></a>
+# Questions
+A question is a node that requires feedback from user.
+
+## Supported question types:
+- [Text](#Text)
+- [Dropdown](#Dropdown)
+- [Radio](#Radio)
+- [Checkbox](#Checkbox)
+- [Net Promoter Score](#NPS)
+- [Lead Generation Form](#LeadGen)
+
+<a name="Text"></a>
+### Text
+User can provide text answer for given question.  
+If the question is required, one character is enough for an answer to be counted as valid.
+
+<a name="Dropdown"></a>
+### Dropdown
+User have to select one answer from list. This view always is the same height.  
+First one is selected by default.
+
+<a name="Radio"></a>
+### Radio
+User have to select one answer from list. Longer the list - heigher the view.  
+By default, none answer is selected.
+If there is no next button displayed, selecting answer will go to next view without any possibility to change it again.  
+If you want the user to have a possibility to change selected answer until he's sure, be sure to select  
+- [x] `Always show confirmation button`  
+
+option on question creation screen.
+
+<a name="Checkbox"></a>
+### Checkbox
+User can select any number of answers from list. Longer the list - heigher the view.  
+By default, none answer is selected.
+If the question is required, one selected option is enough for an answer to be counted as valid.
+
+<a name="NPS"></a>
+### Net Promoter Score
+User need to select score from 0 to 10. This is business standard.  
+Question is required.  
+"Next" button is always visible.
+
+<a name="LeadGen"></a>
+### Lead Generation Form
+Special type of question.  
+A user provides input for given form that can contain more than one text field.  
+  
+  
+Each question has a title. Optionally you can add a description to question, and place it before or after the title.  
+The title will always be displayed with bold font, description with regular.  
+
+<a name ="Messages"></a>
+#  Messages
