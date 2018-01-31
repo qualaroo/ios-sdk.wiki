@@ -2,30 +2,9 @@
 #### Keep in mind that this page describes features for iOS version.
 #### Android version can have minor differences that [can be checked here](https://github.com/qualaroo/AndroidSDK/wiki).  
 ---
-### Supported question types:
-- Text
-- Dropdown
-- Radio
-- Checkbox
-- NPS
 
-Each question has a title. Optionally you can add a description to question, and place it before or after the title.  
-The title will always be displayed with bold font, description with regular.  
-
-### Theme
-Since version 1.5.0 usage of colors become more clear. There are 8 colors grouped into 4 sections:
-- Primary
-  - Background - used for background for every view
-  - Text - used for questions (text and description), answers, and lead generation form input fields.
-- UI Elements - used for accessory views like NPS, radio and checkbox buttons text views borders.
-  - Normal - used for not selected or not active component (not selected answer, text view that isn't currently edited), also as a color of the button used to close the survey.
-  - Selected - used for selected/active component (border of current text view, selected radio/checkbox button)
-- Button Text - used for bottom "Next" button
-  - Disabled
-  - Enabled
-- Button Background - used for bottom "Next" button
-  - Disabled
-  - Enabled
+### [[Basic knowledge]]
+### [[Customisation options]]
 
 ### Current features:
 #### Autotracking vs survey showing on demand
