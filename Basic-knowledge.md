@@ -43,7 +43,7 @@ If the question is required, one selected option is enough for an answer to be c
 <a name="NPS"></a>
 ### Net Promoter Score
 User need to select score from 0 to 10. This is business standard.  
-Question is required.  
+The question of this type is required.  
 "Next" button is always visible.
 
 <a name="LeadGen"></a>
