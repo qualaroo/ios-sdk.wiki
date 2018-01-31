@@ -4,7 +4,10 @@ There are two types of views that we can show:
 
 <a name="Questions"></a>
 # Questions
-A question is a node that requires feedback from user.
+A question is a node that requires feedback from user.  
+  
+Each question has a title. Optionally you can add a description to question, and place it before or after the title.  
+The title will always be displayed with bold font, description with regular. 
 
 ## Supported question types:
 - [Text](#Text)
@@ -50,10 +53,7 @@ The question of this type is required.
 ### Lead Generation Form
 Special type of question.  
 A user provides input for given form that can contain more than one text field.  
-  
-  
-Each question has a title. Optionally you can add a description to question, and place it before or after the title.  
-The title will always be displayed with bold font, description with regular.  
+   
 
 <a name ="Messages"></a>
 #  Messages
