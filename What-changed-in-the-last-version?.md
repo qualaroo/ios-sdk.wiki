@@ -1,6 +1,65 @@
 Change Log:
 
 <details open>
+  <summary>1.6.1</summary><p>
+
+* Fixed setting Custom Properties
+</p></details>
+
+<details open>
+  <summary>1.6.0</summary><p>
+
+* Possibility to get basic survey events
+    - surveyDidStart
+    - surveyDidFinish
+    - surveyDidDismiss
+    - surveyDidCloseWithErrorMessage
+* Responses from one survey will now be gathered as single response and grouped on Report page.
+</p></details>
+
+<details open>
+  <summary>1.5.0</summary><p>
+
+* Support for displaying question's description.
+* Support for more color's customization options.
+* Possibility to anchor more than just one answer at the bottom.
+* Freeform comments added to radio and checkbox questions.
+* Added possibility to force show survey regardless of any targeting options.
+* Minor UI tweaks for the LeadGenForm view.
+</p></details>
+
+<details open>
+  <summary>1.4.4</summary><p>
+
+* Removing 72 hours pause between showing the same survey again.
+* Ignoring the whole survey if it contains unsupported node type.
+* Fixed showing survey when UIViewController is not passed and rootViewController isn't UINavigation controller.
+* Swift version 4.0.3.
+</p></details>
+
+<details open>
+  <summary>1.4.3</summary><p>
+
+* Adding **@objc** annotation to all public methods.
+</p></details>
+
+<details open>
+  <summary>1.4.2</summary><p>
+
+* Using `numericAndPuntctation` keyboard for Lead Generation Form phone field.
+* Delay view change after selecting answer when on single answer questions view by 100ms.
+</p></details>
+
+
+<details open>
+  <summary>1.4.1</summary><p>
+
+* **[Breaking change]** Using `rootViewController` for displaying surveys, when nil is passed second parameter in `Qualaroo.shared.showSurvey(with: String, on: UIViewController)`.
+* Fix for iPhone X to pin surveys to the very bottom of the screen.
+</p></details>
+
+
+<details open>
   <summary>1.4.0</summary><p>
 
 * Added support for Lead Generation Form
