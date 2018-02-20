@@ -1,6 +1,24 @@
 Change Log:
 
 <details open>
+  <summary>1.6.4</summary><p>
+
+* Possibility to change default logo image.
+</p></details>
+
+<details open>
+  <summary>1.6.3</summary><p>
+
+* Removed force unwrap on the application icon.
+</p></details>
+
+<details open>
+  <summary>1.6.2</summary><p>
+
+* Fixed NPS crash
+</p></details>
+
+<details open>
   <summary>1.6.1</summary><p>
 
 * Fixed setting Custom Properties
