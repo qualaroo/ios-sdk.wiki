@@ -13,6 +13,16 @@ Since version 1.5.0 usage of colors become more clear. There are 8 colors groupe
   - Disabled
   - Enabled
 
+# Logo
+Each view has the logo displayed on top. For messages, it's in the middle of the view, for questions it's on the left side.  
+The logo can be set on the dashboard and it can be different for every survey.  
+If there is no logo specified for the survey, SDK is checking if there is default logo set. It can be done using:
+```
+Qualaroo.shared().setDefaultLogoImage(named: "Logo_Name")
+```
+If there is no such logo, then it tries to use default application icon from main application bundle.  
+In rare cases when this is not possible, Qualaroo logo will be displayed.  
+
 # Size
 There are two options for a survey to show:
 - Take only needed part of the screen - the survey will use only as much of screen as it needs. It will resize if the current question needs more or less of space. It will never cover status bar.  
