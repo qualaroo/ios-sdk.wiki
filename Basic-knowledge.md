@@ -52,6 +52,8 @@ The question of this type is required.
 <a name="LeadGen"></a>
 # Lead Generation Form
 Special type of question.  
+Have a title and a description, just like a question.  
+  
 A user provides input for given form that can contain more than one text field.  
 You can add Lead Generation Form to gather user input. Each field can be set as required. The user won't be able to press "Next" button if any of the required fields are empty.
 
