@@ -1,4 +1,4 @@
-There are two types of views that we can show:
+There are three types of views that we can show:
 - [Questions](#Questions)
 - [Lead Generation Form](#LeadGen)
 - [Messages](#Messages) 
