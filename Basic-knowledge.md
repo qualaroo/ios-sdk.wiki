@@ -1,5 +1,6 @@
 There are two types of views that we can show:
 - [Questions](#Questions)
+- [Lead Generation Form](#LeadGen)
 - [Messages](#Messages) 
 
 <a name="Questions"></a>
@@ -15,7 +16,6 @@ The title will always be displayed with bold font, description with regular.
 - [Radio](#Radio)
 - [Checkbox](#Checkbox)
 - [Net Promoter Score](#NPS)
-- [Lead Generation Form](#LeadGen)
 
 <a name="Text"></a>
 ### Text
@@ -50,10 +50,10 @@ The question of this type is required.
 "Next" button is always visible.
 
 <a name="LeadGen"></a>
-### Lead Generation Form
+# Lead Generation Form
 Special type of question.  
 A user provides input for given form that can contain more than one text field.  
-   
+You can add Lead Generation Form to gather user input. Each field can be set as required. The user won't be able to press "Next" button if any of the required fields are empty.
 
 <a name ="Messages"></a>
 #  Messages
