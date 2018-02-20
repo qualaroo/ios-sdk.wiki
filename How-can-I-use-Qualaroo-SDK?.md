@@ -14,9 +14,6 @@
 ### Current features:
 #### [[Languages]]
 
-#### Lead Generation Form
-You can add Lead Generation Form to gather user input. Each field can be set as required. The user won't be able to press "Next" button if any of the required fields are empty.
-
 #### Call-To-Action
 You can add call-to-action button for finishing messages. After pressing the button we can redirect a user to:
 - Safari - We can use any link here. Scheme: `https://<link-here>`
