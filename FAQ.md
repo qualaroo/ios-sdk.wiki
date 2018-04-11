@@ -1,6 +1,7 @@
 ### I created a survey, but it isn't showing.
 
 **The most common mistake is to forget to activate the survey.** You can do it on dashboard main surveys list.
+<img src="https://user-images.githubusercontent.com/8074854/38608520-e3a7f810-3d7b-11e8-9cf6-0e560a2e92b2.png" width="250" height="255">
 
 Apart from that, there can be many different reasons why the survey is not showing.  
 
