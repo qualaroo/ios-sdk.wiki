@@ -1,7 +1,8 @@
 ### I created a survey, but it isn't showing.
 
-The most common mistake is to forget to activate the survey. You can do it on dashboard main surveys list.
-There can be different reasons why the survey is not showing.  
+**The most common mistake is to forget to activate the survey.** You can do it on dashboard main surveys list.
+
+Apart from that, there can be many different reasons why the survey is not showing.  
 
 Check debug logs and compare to this list:  
 
