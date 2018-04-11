@@ -1,6 +1,20 @@
 Change Log:
 
 <details open>
+  <summary>1.7.0</summary><p>
+
+* **[Breaking change]** Use configure with `configure(with apiKey: String)` instead of `configure(withApiKey apiKey: String, autotracking: Bool = true)`.
+* Autotracking is now disabled by default - previously it was enabled. Use `turnOnAutoShow()` and `turnOffAutoShow()` to control this feature.
+* Bitcode has been enabled.
+* Personalized questions can be now used.
+* Binary question types support.
+* You can now get answer callbacks by adding delegate object to `showSurvey` call.
+* You can now force SDK to update surveys list before scheduled time by calling `updateSurveysNow()`.
+* Minor UI/UX changes.
+* Possibility to set a custom default icon for all displayed surveys.
+</p></details>
+
+<details open>
   <summary>1.6.4</summary><p>
 
 * Possibility to change default logo image.
