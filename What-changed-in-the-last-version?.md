@@ -1,6 +1,12 @@
 Change Log:
 
 <details open>
+  <summary>1.7.1</summary><p>
+
+* Swift version 4.1
+</p></details>
+
+<details open>
   <summary>1.7.0</summary><p>
 
 * **[Breaking change]** Use configure with `configure(with apiKey: String)` instead of `configure(withApiKey apiKey: String, autotracking: Bool = true)`.
